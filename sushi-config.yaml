@@ -22,7 +22,7 @@ publisher:
 
 # don't change the order of the dependencies
 dependencies:
-  lt.hl7.fhir.eu: 0.0.3
+  lt.hl7.fhir.eu: current
   # uri names the ImplementationGuide resource this package ships; the package
   # canonical alone is not it, and the publisher asks for the IG URL.
   hl7.terminology.r5:
